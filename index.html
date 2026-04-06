@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HyperUI Landing</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-gray-50 text-gray-800">
+    <!-- PROMO -->
+    <div
+      class="bg-gradient-to-r from-purple-600 to-pink-500 text-white text-center py-2 text-sm font-medium"
+    >
+      Special Offer! Get 50% OFF today →
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="bg-white/70 backdrop-blur-lg sticky top-0 z-50 shadow-sm">
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between px-6 h-16"
+      >
+        <h1 class="text-xl font-bold text-purple-600">BroStore</h1>
+
+        <nav class="hidden md:flex gap-6 text-sm font-medium">
+          <a href="#" class="hover:text-purple-600">Home</a>
+          <a href="#" class="hover:text-purple-600">About</a>
+          <a href="#" class="hover:text-purple-600">Services</a>
+          <a href="#" class="hover:text-purple-600">Projects</a>
+          <a href="#" class="hover:text-purple-600">Blog</a>
+        </nav>
+
+        <div class="flex gap-3">
+          <a
+            href="cara-belanja.html"
+            class="px-4 py-2 text-sm rounded-lg bg-gray-100 hover:bg-gray-200"
+          >
+            How to Order
+          </a>
+          <a
+            class="block px-4 py-2 text-sm rounded-lg bg-purple-600 text-white hover:bg-purple-700"
+            href="https://wa.me/6287848418143"
+            target="_blank"
+          >
+            Chat Admin
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="relative overflow-hidden">
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-purple-500 to-pink-500 opacity-10"
+      ></div>
+
+      <div class="relative max-w-7xl mx-auto px-6 py-20 text-center">
+        <h2 class="text-4xl md:text-5xl font-bold mb-6">
+          Build Something Amazing
+        </h2>
+        <p class="text-gray-600 max-w-xl mx-auto mb-8">
+          Create modern UI faster with Tailwind & HyperUI components.
+        </p>
+
+        <form class="flex flex-col sm:flex-row gap-4 justify-center">
+          <input
+            type="email"
+            placeholder="Enter your email"
+            class="px-4 py-3 rounded-lg border focus:ring-2 focus:ring-purple-400 outline-none"
+          />
+          <button
+            class="px-6 py-3 rounded-lg bg-gradient-to-r from-purple-600 to-pink-500 text-white hover:scale-105 transition"
+          >
+            Get Started
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="max-w-7xl mx-auto px-6 py-16">
+      <h3 class="text-2xl font-bold mb-8 text-center">Featured Products</h3>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- CARD 1 -->
+        <div
+          class="group bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition"
+        >
+          <a
+            href="https://wa.me/6287848418143?text=BroStore%20I%20want%20to%20buy%20Limited%20Edition%20Shoes"
+            target="_blank"
+            class="block"
+          >
+            <div class="relative h-64 overflow-hidden">
+              <img
+                src="https://i.pinimg.com/1200x/1b/5a/cf/1b5acf07850d15d1e7df635dd58bc53b.jpg"
+                alt="Limited Edition Shoes"
+                class="absolute w-full h-full object-cover group-hover:scale-110 transition duration-500"
+              />
+            </div>
+          </a>
+          <div class="p-5">
+            <h4 class="font-semibold text-lg group-hover:text-purple-600">
+              Limited Edition Shoes
+            </h4>
+            <p class="text-gray-500 text-sm mt-2">
+              Premium sneakers with modern style.
+            </p>
+            <p class="mt-4 font-bold text-purple-600">$189.99</p>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div
+          class="group bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition"
+        >
+          <a
+            href="https://wa.me/6287848418143?text=BroStore%20I%20want%20to%20buy%20Minimal%20Jacket"
+            target="_blank"
+            class="block"
+          >
+            <div class="relative h-64 overflow-hidden">
+              <img
+                src="https://i.pinimg.com/1200x/8e/ea/13/8eea13aed6d66d753fb18a57f2f60693.jpg"
+                alt="Minimal Jacket"
+                class="absolute w-full h-full object-cover group-hover:scale-110 transition duration-500"
+              />
+            </div>
+          </a>
+          <div class="p-5">
+            <h4 class="font-semibold text-lg group-hover:text-purple-600">
+              Minimal Jacket
+            </h4>
+            <p class="text-gray-500 text-sm mt-2">
+              Clean and stylish everyday wear.
+            </p>
+            <p class="mt-4 font-bold text-purple-600">$129.99</p>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div
+          class="group bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition"
+        >
+          <a
+            href="https://wa.me/6287848418143?text=BroStore%20I%20want%20to%20buy%20Urban%20Backpack"
+            target="_blank"
+            class="block"
+          >
+            <div class="relative h-64 overflow-hidden">
+              <img
+                src="https://i.pinimg.com/1200x/87/ba/f6/87baf69f696d9529fc6f938baa9eca4b.jpg"
+                alt="Urban Backpack"
+                class="absolute w-full h-full object-cover group-hover:scale-110 transition duration-500"
+              />
+            </div>
+          </a>
+          <div class="p-5">
+            <h4 class="font-semibold text-lg group-hover:text-purple-600">
+              Urban Backpack
+            </h4>
+            <p class="text-gray-500 text-sm mt-2">
+              Perfect companion for daily activity.
+            </p>
+            <p class="mt-4 font-bold text-purple-600">$89.99</p>
+          </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div
+          class="group bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition"
+        >
+          <a
+            href="https://wa.me/6287848418143?text=BroStore%20I%20want%20to%20buy%20Classic%20Watch"
+            target="_blank"
+            class="block"
+          >
+            <div class="relative h-64 overflow-hidden">
+              <img
+                src="https://i.pinimg.com/1200x/49/63/32/49633206ac924bde4f65e7f4e8f9c827.jpg"
+                alt="Classic Watch"
+                class="absolute w-full h-full object-cover group-hover:scale-110 transition duration-500"
+              />
+            </div>
+          </a>
+          <div class="p-5">
+            <h4 class="font-semibold text-lg group-hover:text-purple-600">
+              Classic Watch
+            </h4>
+            <p class="text-gray-500 text-sm mt-2">
+              Elegant and timeless design.
+            </p>
+            <p class="mt-4 font-bold text-purple-600">$249.99</p>
+          </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div
+          class="group bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition"
+        >
+          <a
+            href="https://wa.me/6287848418143?text=BroStore%20I%20want%20to%20buy%20Sunglasses"
+            target="_blank"
+            class="block"
+          >
+            <div class="relative h-64 overflow-hidden">
+              <img
+                src="https://i.pinimg.com/736x/03/e1/fa/03e1fa1806e4ae1fa2f1e7807689b892.jpg"
+                alt="Sunglasses"
+                class="absolute w-full h-full object-cover group-hover:scale-110 transition duration-500"
+              />
+            </div>
+          </a>
+          <div class="p-5">
+            <h4 class="font-semibold text-lg group-hover:text-purple-600">
+              Sunglasses
+            </h4>
+            <p class="text-gray-500 text-sm mt-2">Cool style for sunny days.</p>
+            <p class="mt-4 font-bold text-purple-600">$59.99</p>
+          </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div
+          class="group bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition"
+        >
+          <a
+            href="https://wa.me/6287848418143?text=BroStore%20I%20want%20to%20buy%20Running%20Shoes"
+            target="_blank"
+            class="block"
+          >
+            <div class="relative h-64 overflow-hidden">
+              <img
+                src="https://i.pinimg.com/1200x/5e/ab/ac/5eabac40845b7760da7321eacb6eb8a7.jpg"
+                alt="Running Shoes"
+                class="absolute w-full h-full object-cover group-hover:scale-110 transition duration-500"
+              />
+            </div>
+          </a>
+          <div class="p-5">
+            <h4 class="font-semibold text-lg group-hover:text-purple-600">
+              Running Shoes
+            </h4>
+            <p class="text-gray-500 text-sm mt-2">
+              Lightweight and comfortable.
+            </p>
+            <p class="mt-4 font-bold text-purple-600">$159.99</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-10 text-center text-sm">
+      © 2026 BroStore. All rights reserved.
+    </footer>
+  </body>
+</html>
